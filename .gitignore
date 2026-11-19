@@ -1,0 +1,59 @@
+# Unity-generated state and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Cc]odeCoverage/
+/[Aa]ssets/AssetStoreTools*
+
+# IDE-generated files
+/.vs/
+/.vsconfig
+/.idea/
+/.vscode/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.unityproj
+/*.opendb
+/*.VC.db
+/*.pdb
+/*.mdb
+/*.tmp
+
+# OS files and local credentials
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+
+# Local flight recordings (keep the authored CSV layouts in Assets/logger)
+/Simulator_*.csv
+/*_Trajectory.csv
+/FlightLogs/
+/Simulator_outofRangeLogger/
+
+# Extracted duplicate of this project; the root Assets/ is authoritative
+/DroneSimulator_ARUnified/
+
+# Local archives
+/*.zip
+/*.7z
+/*.tar
+/*.tar.gz
+/*.tar.xz

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 3.6.5 commit date:2023-10-16, commit time:14:30, hash:cf1e1ed46b7e</authoring_tool>
+    </contributor>
+    <created>2025-03-24T22:06:24</created>
+    <modified>2025-03-24T22:06:24</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_effects>
+    <effect id="signA-effect">
+      <profile_COMMON>
+        <newparam sid="A1_png-surface">
+          <surface type="2D">
+            <init_from>A1_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="A1_png-sampler">
+          <sampler2D>
+            <source>A1_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="A1_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="whiteWall_005-effect">
+      <profile_COMMON>
+        <newparam sid="wall_005-surface">
+          <surface type="2D">
+            <init_from>wall_005</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="wall_005-sampler">
+          <sampler2D>
+            <source>wall_005-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="wall_005-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="grayCurtain_002-effect">
+      <profile_COMMON>
+        <newparam sid="grayCurtainTexture3_003-surface">
+          <surface type="2D">
+            <init_from>grayCurtainTexture3_003</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="grayCurtainTexture3_003-sampler">
+          <sampler2D>
+            <source>grayCurtainTexture3_003-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="grayCurtainTexture3_003-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <transparent opaque="A_ONE">
+              <color sid="alpha">0 0 0 0.5</color>
+            </transparent>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="material_black_002-effect">
+      <profile_COMMON>
+        <newparam sid="blackCurtain_002-surface">
+          <surface type="2D">
+            <init_from>blackCurtain_002</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="blackCurtain_002-sampler">
+          <sampler2D>
+            <source>blackCurtain_002-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="blackCurtain_002-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <transparent opaque="A_ONE">
+              <color sid="alpha">0 0 0 0.05</color>
+            </transparent>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="whiteWall_006-effect">
+      <profile_COMMON>
+        <newparam sid="wall_006-surface">
+          <surface type="2D">
+            <init_from>wall_006</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="wall_006-sampler">
+          <sampler2D>
+            <source>wall_006-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="wall_006-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="woodTexture_002-effect">
+      <profile_COMMON>
+        <newparam sid="woodTexture_003-surface">
+          <surface type="2D">
+            <init_from>woodTexture_003</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="woodTexture_003-sampler">
+          <sampler2D>
+            <source>woodTexture_003-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="woodTexture_003-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="ceilingTexture_002-effect">
+      <profile_COMMON>
+        <newparam sid="ceiling_002-surface">
+          <surface type="2D">
+            <init_from>ceiling_002</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="ceiling_002-sampler">
+          <sampler2D>
+            <source>ceiling_002-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="ceiling_002-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="signC-effect">
+      <profile_COMMON>
+        <newparam sid="C5_png-surface">
+          <surface type="2D">
+            <init_from>C5_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="C5_png-sampler">
+          <sampler2D>
+            <source>C5_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="C5_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="signB-effect">
+      <profile_COMMON>
+        <newparam sid="B2_png-surface">
+          <surface type="2D">
+            <init_from>B2_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="B2_png-sampler">
+          <sampler2D>
+            <source>B2_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="B2_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="signd-effect">
+      <profile_COMMON>
+        <newparam sid="D4_png-surface">
+          <surface type="2D">
+            <init_from>D4_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="D4_png-sampler">
+          <sampler2D>
+            <source>D4_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="D4_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="signE-effect">
+      <profile_COMMON>
+        <newparam sid="E5_png-surface">
+          <surface type="2D">
+            <init_from>E5_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="E5_png-sampler">
+          <sampler2D>
+            <source>E5_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="E5_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="signF-effect">
+      <profile_COMMON>
+        <newparam sid="F3_png-surface">
+          <surface type="2D">
+            <init_from>F3_png</init_from>
+          </surface>
+        </newparam>
+        <newparam sid="F3_png-sampler">
+          <sampler2D>
+            <source>F3_png-surface</source>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <texture texture="F3_png-sampler" texcoord="UVMap"/>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images>
+    <image id="A1_png" name="A1_png">
+      <init_from>A1.png</init_from>
+    </image>
+    <image id="B2_png" name="B2_png">
+      <init_from>B2.png</init_from>
+    </image>
+    <image id="C5_png" name="C5_png">
+      <init_from>C5.png</init_from>
+    </image>
+    <image id="D4_png" name="D4_png">
+      <init_from>D4.png</init_from>
+    </image>
+    <image id="E5_png" name="E5_png">
+      <init_from>E5.png</init_from>
+    </image>
+    <image id="F3_png" name="F3_png">
+      <init_from>F3.png</init_from>
+    </image>
+    <image id="blackCurtain_002" name="blackCurtain_002">
+      <init_from>blackCurtain.002.jpg</init_from>
+    </image>
+    <image id="ceiling_002" name="ceiling_002">
+      <init_from>ceiling.002.png</init_from>
+    </image>
+    <image id="grayCurtainTexture3_003" name="grayCurtainTexture3_003">
+      <init_from>grayCurtainTexture3.003.png</init_from>
+    </image>
+    <image id="wall_005" name="wall_005">
+      <init_from>wall.005.webp</init_from>
+    </image>
+    <image id="wall_006" name="wall_006">
+      <init_from>wall.006.webp</init_from>
+    </image>
+    <image id="woodTexture_003" name="woodTexture_003">
+      <init_from>woodTexture.003.png</init_from>
+    </image>
+  </library_images>
+  <library_materials>
+    <material id="signA-material" name="signA">
+      <instance_effect url="#signA-effect"/>
+    </material>
+    <material id="whiteWall_005-material" name="whiteWall.005">
+      <instance_effect url="#whiteWall_005-effect"/>
+    </material>
+    <material id="grayCurtain_002-material" name="grayCurtain.002">
+      <instance_effect url="#grayCurtain_002-effect"/>
+    </material>
+    <material id="material_black_002-material" name="material_black.002">
+      <instance_effect url="#material_black_002-effect"/>
+    </material>
+    <material id="whiteWall_006-material" name="whiteWall.006">
+      <instance_effect url="#whiteWall_006-effect"/>
+    </material>
+    <material id="woodTexture_002-material" name="woodTexture.002">
+      <instance_effect url="#woodTexture_002-effect"/>
+    </material>
+    <material id="ceilingTexture_002-material" name="ceilingTexture.002">
+      <instance_effect url="#ceilingTexture_002-effect"/>
+    </material>
+    <material id="signC-material" name="signC">
+      <instance_effect url="#signC-effect"/>
+    </material>
+    <material id="signB-material" name="signB">
+      <instance_effect url="#signB-effect"/>
+    </material>
+    <material id="signd-material" name="signd">
+      <instance_effect url="#signd-effect"/>
+    </material>
+    <material id="signE-material" name="signE">
+      <instance_effect url="#signE-effect"/>
+    </material>
+    <material id="signF-material" name="signF">
+      <instance_effect url="#signF-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="Plane-mesh" name="Plane">
+      <mesh>
+        <source id="Plane-mesh-positions">
+          <float_array id="Plane-mesh-positions-array" count="216">-0.3639703 40.1511 2.538599 1.63603 40.1511 2.538599 -0.3639703 42.1511 2.538599 1.63603 42.1511 2.538599 -26.85744 -55.4 2.534327 -30.85744 -55.4 2.534327 -26.85744 55.39999 2.534327 -30.85744 55.39999 2.534327 -26.85745 -55.4 4.884327 -30.85745 -55.4 4.884327 -26.85745 55.39999 4.884327 -30.85745 55.39999 4.884327 26.9 -55.40001 2.335667 -26.9 -55.40001 2.335667 26.9 55.39998 2.335667 -26.9 55.39998 2.335667 26.9 -55.40001 2.535667 -26.9 -55.40001 2.535667 26.9 55.39998 2.535667 -26.9 55.39998 2.535667 26.9 -59.39053 2.53459 -26.9 -59.39053 2.53459 26.9 -55.39053 2.53459 -26.9 -55.39053 2.53459 26.89999 -59.39053 4.884591 -26.9 -59.39053 4.884591 26.89999 -55.39053 4.884591 -26.9 -55.39053 4.884591 30.80185 -55.40001 2.532131 26.80185 -55.40001 2.532131 30.80185 55.39998 2.532131 26.80185 55.39998 2.532131 30.80184 -55.40001 4.882132 26.80185 -55.40001 4.882131 30.80184 55.39998 4.882132 26.80185 55.39998 4.882131 26.89999 -55.40002 4.884801 -26.9 -55.40002 4.884801 26.89999 55.39997 4.884801 -26.9 55.39997 4.884801 26.89999 -55.40002 5.084801 -26.9 -55.40002 5.084801 26.89999 55.39997 5.084801 -26.9 55.39997 5.084801 -4.238572 21.63429 2.537708 -2.238572 21.63429 2.537708 -4.238572 23.63429 2.537708 -2.238572 23.63429 2.537708 1.031908 30.89642 4.884186 3.031869 30.88393 4.884186 1.019411 28.89646 4.884186 3.019372 28.88396 4.884186 26.9 55.43156 2.53459 -26.9 55.43156 2.53459 26.9 59.43156 2.53459 -26.9 59.43156 2.53459 26.89999 55.43156 4.88459 -26.9 55.43156 4.88459 26.89999 59.43156 4.88459 -26.9 59.43156 4.88459 -5.759601 11.15435 4.884186 -3.75964 11.14185 4.884186 -5.772098 9.154388 4.884186 -3.772137 9.141891 4.884186 -0.4436109 -9.125445 2.537708 1.556389 -9.125445 2.537708 -0.4436109 -7.125445 2.537708 1.556389 -7.125445 2.537708 -2.873053 -31.25386 4.884186 -0.8730924 -31.26636 4.884186 -2.88555 -33.25382 4.884186 -0.8855893 -33.26631 4.884186</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-positions-array" count="72" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Plane-mesh-normals">
+          <float_array id="Plane-mesh-normals-array" count="75">0 0 1 0 0 -1 0 1 4.86991e-7 0 -1 0 1 0 1.62328e-6 -1 0 -1.62328e-6 0 1 0 1 0 0 -1 0 0 0 1 -5.19537e-7 1 0 1.62328e-6 -1 0 -1.62328e-6 0 1 4.86997e-7 1 0 1.62327e-6 -1.76951e-7 0 -1 0 1 2.75682e-7 -1.76951e-7 0 -1 -1.76951e-7 0 -1 0 -1 -4.86979e-7 1 0 1.62328e-6 -1 0 -1.62328e-6 0 -1 -2.78158e-7 -2.7543e-7 0 1 0 -1 -4.86972e-7 0 -1 5.17061e-7</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-normals-array" count="25" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Plane-mesh-map-0">
+          <float_array id="Plane-mesh-map-0-array" count="504">0.1456764 0.2450663 0.8543235 0.8893128 0.142717 0.8859417 2.02374 -1.999876 1.01173 -0.9999583 1.013412 -2.000182 2.022057 -0.9996507 1.010048 2.65281e-4 1.01173 -0.9999583 2.020375 5.72526e-4 1.008366 1.00049 1.010048 2.65281e-4 1.008366 1.00049 2.01701 2.001019 1.006683 2.000713 1.010048 2.65281e-4 -0.00196141 1.000183 -2.79133e-4 -4.13232e-5 3.030702 8.79238e-4 2.018692 1.000796 2.020375 5.72526e-4 -1.936117 1.010422 -0.9628785 0.009257614 -1.93695 0.0149663 -0.9620466 1.004713 0.01119303 0.003549039 -0.9628785 0.009257614 0.01202505 0.9990047 0.9852643 -0.002159416 0.01119303 0.003549039 0.9860963 0.9932961 1.959336 -0.007867872 0.9852643 -0.002159416 0.01119303 0.003549039 0.9844325 -0.9976149 0.01036113 -0.9919063 0.01285696 1.99446 0.9860963 0.9932961 0.01202505 0.9990047 0.9878721 -0.958155 0.01212793 0.01758909 0.01212793 -0.958155 0.9878721 0.01758909 0.01212793 0.9933332 0.01212793 0.01758909 0.9878721 0.9933332 0.01212793 1.969077 0.01212793 0.9933332 0.01212793 1.969077 0.9878721 2.944822 0.01212793 2.944822 0.01212793 0.9933332 -0.9636161 1.969077 -0.9636161 0.9933332 1.963616 0.9933332 0.9878721 1.969077 0.9878721 0.9933332 -0.003169775 -2.026984 -1.013497 -1.016657 -1.013497 -2.026984 -0.003169775 -1.016657 -1.013497 -0.00632888 -1.013497 -1.016657 -0.003169775 -0.00632888 -1.013497 1.003999 -1.013497 -0.00632888 -1.013497 1.003999 -0.003169775 2.014326 -1.013497 2.014326 -1.013497 -0.00632888 -2.023824 1.003999 -2.023824 -0.00632888 1.007158 -0.00632888 -0.003169775 1.003999 -0.003169775 -0.00632888 -2.284514 0.9934647 -1.466462 0.02313351 -2.285214 0.02866631 -1.465762 0.987932 -0.6477091 0.01760077 -1.466462 0.02313351 -0.6470097 0.9823992 0.1710431 0.01206803 -0.6477091 0.01760077 0.1717424 0.9768665 0.9897955 0.006535351 0.1710431 0.01206803 -0.6477091 0.01760077 0.1703439 -0.9527303 -0.6484084 -0.9471976 -0.6463105 1.947198 0.1717424 0.9768665 -0.6470097 0.9823992 0.1422352 0.2515296 0.8577647 0.8879526 0.1422353 0.8879526 0.142717 0.8859417 0.857283 0.2484374 0.8543235 0.8893128 0.9878721 -0.958155 0.01212793 0.01758909 0.01212793 -0.958155 0.9878721 0.01758909 0.01212793 0.9933332 0.01212793 0.01758909 0.9878721 0.9933332 0.01212793 1.969077 0.01212793 0.9933332 0.01212793 1.969077 0.9878721 2.944822 0.01212793 2.944822 0.01212793 0.9933332 -0.9636161 1.969077 -0.9636161 0.9933332 1.963616 0.9933332 0.9878721 1.969077 0.9878721 0.9933332 0.142717 0.8859417 0.857283 0.2484374 0.8543235 0.8893128 0.1422352 0.2515296 0.8577647 0.8879526 0.1422353 0.8879526 0.142717 0.8859417 0.857283 0.2484374 0.8543235 0.8893128 0.1456764 0.2450663 0.857283 0.2484374 0.8543235 0.8893128 2.02374 -1.999876 2.022057 -0.9996507 1.01173 -0.9999583 2.022057 -0.9996507 2.020375 5.72526e-4 1.010048 2.65281e-4 2.020375 5.72526e-4 2.018692 1.000796 1.008366 1.00049 1.008366 1.00049 2.018692 1.000796 2.01701 2.001019 1.010048 2.65281e-4 1.008366 1.00049 -0.00196141 1.000183 3.030702 8.79238e-4 3.02902 1.001103 2.018692 1.000796 -1.936117 1.010422 -0.9620466 1.004713 -0.9628785 0.009257614 -0.9620466 1.004713 0.01202505 0.9990047 0.01119303 0.003549039 0.01202505 0.9990047 0.9860963 0.9932961 0.9852643 -0.002159416 0.9860963 0.9932961 1.960168 0.9875875 1.959336 -0.007867872 0.01119303 0.003549039 0.9852643 -0.002159416 0.9844325 -0.9976149 0.01285696 1.99446 0.9869287 1.988751 0.9860963 0.9932961 0.9878721 -0.958155 0.9878721 0.01758909 0.01212793 0.01758909 0.9878721 0.01758909 0.9878721 0.9933332 0.01212793 0.9933332 0.9878721 0.9933332 0.9878721 1.969077 0.01212793 1.969077 0.01212793 1.969077 0.9878721 1.969077 0.9878721 2.944822 0.01212793 0.9933332 0.01212793 1.969077 -0.9636161 1.969077 1.963616 0.9933332 1.963616 1.969077 0.9878721 1.969077 -0.003169775 -2.026984 -0.003169775 -1.016657 -1.013497 -1.016657 -0.003169775 -1.016657 -0.003169775 -0.00632888 -1.013497 -0.00632888 -0.003169775 -0.00632888 -0.003169775 1.003999 -1.013497 1.003999 -1.013497 1.003999 -0.003169775 1.003999 -0.003169775 2.014326 -1.013497 -0.00632888 -1.013497 1.003999 -2.023824 1.003999 1.007158 -0.00632888 1.007158 1.003999 -0.003169775 1.003999 -2.284514 0.9934647 -1.465762 0.987932 -1.466462 0.02313351 -1.465762 0.987932 -0.6470097 0.9823992 -0.6477091 0.01760077 -0.6470097 0.9823992 0.1717424 0.9768665 0.1710431 0.01206803 0.1717424 0.9768665 0.9904948 0.9713338 0.9897955 0.006535351 -0.6477091 0.01760077 0.1710431 0.01206803 0.1703439 -0.9527303 -0.6463105 1.947198 0.172442 1.941665 0.1717424 0.9768665 0.1422352 0.2515296 0.8577647 0.2515295 0.8577647 0.8879526 0.142717 0.8859417 0.1456764 0.2450663 0.857283 0.2484374 0.9878721 -0.958155 0.9878721 0.01758909 0.01212793 0.01758909 0.9878721 0.01758909 0.9878721 0.9933332 0.01212793 0.9933332 0.9878721 0.9933332 0.9878721 1.969077 0.01212793 1.969077 0.01212793 1.969077 0.9878721 1.969077 0.9878721 2.944822 0.01212793 0.9933332 0.01212793 1.969077 -0.9636161 1.969077 1.963616 0.9933332 1.963616 1.969077 0.9878721 1.969077 0.142717 0.8859417 0.1456764 0.2450663 0.857283 0.2484374 0.1422352 0.2515296 0.8577647 0.2515295 0.8577647 0.8879526 0.142717 0.8859417 0.1456764 0.2450663 0.857283 0.2484374</float_array>
+          <technique_common>
+            <accessor source="#Plane-mesh-map-0-array" count="252" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Plane-mesh-vertices">
+          <input semantic="POSITION" source="#Plane-mesh-positions"/>
+        </vertices>
+        <triangles material="signA-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>1 0 0 2 0 1 0 0 2 1 0 126 3 0 127 2 0 128</p>
+        </triangles>
+        <triangles material="whiteWall_005-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>53 1 99 54 1 100 52 1 101 55 15 102 58 15 103 54 15 104 59 0 105 56 0 106 58 0 107 56 3 108 53 3 109 52 3 110 58 10 111 52 10 112 54 10 113 55 11 114 57 11 115 59 11 116 53 1 225 55 1 226 54 1 227 55 6 228 59 6 229 58 6 230 59 0 231 57 0 232 56 0 233 56 24 234 57 24 235 53 24 236 58 10 237 56 10 238 52 10 239 55 11 240 53 11 241 57 11 242</p>
+        </triangles>
+        <triangles material="grayCurtain_002-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>37 1 75 38 1 76 36 1 77 39 6 78 42 6 79 38 6 80 43 0 81 40 0 82 42 0 83 41 3 84 36 3 85 40 3 86 42 7 87 36 7 88 38 7 89 39 8 90 41 8 91 43 8 92 37 1 201 39 1 202 38 1 203 39 6 204 43 6 205 42 6 206 43 0 207 41 0 208 40 0 209 41 3 210 37 3 211 36 3 212 42 7 213 40 7 214 36 7 215 39 8 216 37 8 217 41 8 218</p>
+        </triangles>
+        <triangles material="material_black_002-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>13 1 21 14 1 22 12 1 23 15 6 24 18 6 25 14 6 26 19 0 27 16 0 28 18 0 29 17 3 30 12 3 31 16 3 32 18 7 33 12 7 34 14 7 35 15 8 36 17 8 37 19 8 38 13 1 147 15 1 148 14 1 149 15 6 150 19 6 151 18 6 152 19 0 153 17 0 154 16 0 155 17 3 156 13 3 157 12 3 158 18 7 159 16 7 160 12 7 161 15 8 162 13 8 163 17 8 164</p>
+        </triangles>
+        <triangles material="whiteWall_006-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>21 1 39 22 1 40 20 1 41 23 9 42 26 9 43 22 9 44 27 0 45 24 0 46 26 0 47 24 3 48 21 3 49 20 3 50 26 10 51 20 10 52 22 10 53 23 11 54 25 11 55 27 11 56 21 1 165 23 1 166 22 1 167 23 6 168 27 6 169 26 6 170 27 0 171 25 0 172 24 0 173 24 21 174 25 21 175 21 21 176 26 10 177 24 10 178 20 10 179 23 11 180 21 11 181 25 11 182</p>
+        </triangles>
+        <triangles material="woodTexture_002-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>29 1 57 30 1 58 28 1 59 31 12 60 34 12 61 30 12 62 35 0 63 32 0 64 34 0 65 32 3 66 29 3 67 28 3 68 34 13 69 28 13 70 30 13 71 31 5 72 33 5 73 35 5 74 29 1 183 31 1 184 30 1 185 31 6 186 35 6 187 34 6 188 35 22 189 33 22 190 32 22 191 32 23 192 33 23 193 29 23 194 34 13 195 32 13 196 28 13 197 31 5 198 29 5 199 33 5 200</p>
+        </triangles>
+        <triangles material="ceilingTexture_002-material" count="12">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>5 1 3 6 1 4 4 1 5 7 2 6 10 2 7 6 2 8 11 0 9 8 0 10 10 0 11 8 3 12 5 3 13 4 3 14 10 4 15 4 4 16 6 4 17 7 5 18 9 5 19 11 5 20 5 1 129 7 1 130 6 1 131 7 6 132 11 6 133 10 6 134 11 0 135 9 0 136 8 0 137 8 18 138 9 18 139 5 18 140 10 19 141 8 19 142 4 19 143 7 20 144 5 20 145 9 20 146</p>
+        </triangles>
+        <triangles material="signC-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>45 0 93 46 0 94 44 0 95 45 0 219 47 0 220 46 0 221</p>
+        </triangles>
+        <triangles material="signB-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>48 14 96 51 14 97 50 14 98 48 1 222 49 1 223 51 1 224</p>
+        </triangles>
+        <triangles material="signd-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>60 16 117 63 16 118 62 16 119 60 1 243 61 1 244 63 1 245</p>
+        </triangles>
+        <triangles material="signE-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>65 0 120 66 0 121 64 0 122 65 0 246 67 0 247 66 0 248</p>
+        </triangles>
+        <triangles material="signF-material" count="2">
+          <input semantic="VERTEX" source="#Plane-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Plane-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Plane-mesh-map-0" offset="2" set="0"/>
+          <p>68 17 123 71 17 124 70 17 125 68 1 249 69 1 250 71 1 251</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="task2" name="task2" type="NODE">
+        <matrix sid="transform">-2.18557e-9 0 1 0 0 0.05 0 0 -0.05 0 -4.37114e-8 0 0 0 0 1</matrix>
+        <instance_geometry url="#Plane-mesh" name="task2">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="signA-material" target="#signA-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="whiteWall_005-material" target="#whiteWall_005-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="grayCurtain_002-material" target="#grayCurtain_002-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="material_black_002-material" target="#material_black_002-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="whiteWall_006-material" target="#whiteWall_006-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="woodTexture_002-material" target="#woodTexture_002-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="ceilingTexture_002-material" target="#ceilingTexture_002-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="signC-material" target="#signC-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="signB-material" target="#signB-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="signd-material" target="#signd-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="signE-material" target="#signE-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="signF-material" target="#signF-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

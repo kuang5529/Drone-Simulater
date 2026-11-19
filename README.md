@@ -1,4 +1,6 @@
-# DroneSimulator ARUnified
+# Drone-Simulater
+
+HCI final project — DroneSimulator ARUnified.
 
 Unity drone obstacle-avoidance simulator with simultaneous FPV and TPV views.
 

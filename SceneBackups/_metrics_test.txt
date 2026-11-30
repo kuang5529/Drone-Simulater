@@ -1,0 +1,8 @@
+mission started, layout=1
+QR1 scanned=True in 1.8s
+QR2 scanned=True in 1.7s
+QR3 scanned=True in 1.7s
+QR4 scanned=True in 1.7s
+QR5 scanned=True in 1.7s
+QR6 scanned=True in 1.8s
+done: scanned=6/6 finished=True

@@ -35,6 +35,8 @@ public class Main : MonoBehaviour
     private bool isMissionStarted = false;
     private bool isMissionFinished = false;
     public bool IsMissionStarted => isMissionStarted;
+    /// <summary>按空白鍵開始任務前的檢查（由 QRScanMissionManager 設定，例如未填受測者名稱時禁止開始）。</summary>
+    public System.Func<bool> CanStartMission;
     public bool IsMissionFinished => isMissionFinished;
     private bool hasShownTakeOff = false;   // 新增：避免 TakeOffPanel 重複顯示
     private float startTime = 0f;
@@ -77,7 +79,8 @@ public class Main : MonoBehaviour
         }
 
         // === (2) 按空白鍵 → 任務開始 ===
-        if (droneController != null && droneController.isFlying && !isMissionStarted && Input.GetKeyDown(KeyCode.Space))
+        if (droneController != null && droneController.isFlying && !isMissionStarted && Input.GetKeyDown(KeyCode.Space)
+            && (CanStartMission == null || CanStartMission()))
         {
             StartPanel.SetActive(true);
             StartCoroutine(HideStartPanelAfterDelay(1.5f));

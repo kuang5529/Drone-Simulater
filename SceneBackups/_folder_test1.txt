@@ -1,0 +1,4 @@
+gate allows start=True
+after start: AR dropdown active=True alpha=0 interactable=False FPV shows AR layer=True
+session folder=D:\HCI-Proj-Drone-Simulater\Logs\TEST_P01\FPVAR_QRLayout_2\Trial_01
+scanned=6 finished=True

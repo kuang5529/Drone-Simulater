@@ -1,0 +1,7 @@
+QR1 scanned=False in 13.35s (editor clock)
+QR2 scanned=True in 5.41s (editor clock)
+QR3 scanned=True in 3.62s (editor clock)
+QR4 scanned=True in 3.29s (editor clock)
+QR5 scanned=True in 6.37s (editor clock)
+QR6 scanned=True in 3.37s (editor clock)
+done: scanned=5/6 finished=False

@@ -1,0 +1,7 @@
+after leaving sphere: square shown=True
+QR id 2 scanned=True after 4.5s, left text='Targets left: 3' msg='Scan successful! 3 targets remaining'
+QR id 4 scanned=True after 2.2s, left text='Targets left: 2' msg='Scan successful! 2 targets remaining'
+QR id 5 scanned=True after 2.1s, left text='Targets left: 1' msg='Scan successful! 1 targets remaining'
+QR id 6 scanned=True after 2.2s, left text='Targets left: 0' msg='Scan successful! 0 targets remaining'
+completed=True scanned=6/6 missionFinished=True isFlying=False
+eventCsv=D:\HCI-Proj-Drone-Simulater\Logs\20261129\Simulator_20261129_030147_771_b5fd5c4f.csv

@@ -1,0 +1,7 @@
+QR1 scanned=True in 2.37s (editor clock)
+QR2 scanned=True in 2.10s (editor clock)
+QR3 scanned=True in 2.20s (editor clock)
+QR4 scanned=True in 1.95s (editor clock)
+QR5 scanned=True in 2.12s (editor clock)
+QR6 scanned=True in 2.16s (editor clock)
+done: scanned=6/6 finished=True session=D:\HCI-Proj-Drone-Simulater\Logs\20261129\Session_20261129_235736_914_ad907103

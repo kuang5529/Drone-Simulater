@@ -17,7 +17,7 @@ public class DroneController : MonoBehaviour
 
     [Header("Hold / Input")]
     [SerializeField] private float minHoldTime = 0f;
-    [SerializeField] private float maxHoldTime = 1.0f;
+    [SerializeField] private float maxHoldTime = 5.0f;
     [SerializeField] private float axisDeadzone = 0.25f;
 
     private Rigidbody rb;

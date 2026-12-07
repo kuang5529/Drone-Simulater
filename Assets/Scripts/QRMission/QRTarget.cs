@@ -3,6 +3,8 @@ using UnityEngine;
 /// <summary>
 /// 一個 QR 偵搜目標。物件的 +Z（藍色箭頭）= QR 面向的方向（朝走道）。
 /// qrSize：QR 邊長；detectRadius：偵測球半徑（看不到，只用距離判定，Scene 視窗選取時會畫出黃色球）。
+/// 子物件 QR / Backing 的位置與大小只在 qrSize 或 backingMargin 改變時才會重設；
+/// 進出 Play mode、重新載入場景都不會動到你手動調整的子物件。
 /// </summary>
 [ExecuteAlways]
 [DisallowMultipleComponent]
@@ -21,12 +23,34 @@ public class QRTarget : MonoBehaviour
     public Transform backing;
 
     public bool IsScanned { get; private set; }
+    [SerializeField, HideInInspector] private string appliedSignature = "";
 
     private static readonly int MainTexId = Shader.PropertyToID("_MainTex");
     private MaterialPropertyBlock block;
 
-    private void OnEnable() => Apply();
-    private void OnValidate() => Apply();
+    private string Signature() =>
+        qrSize.ToString("R", System.Globalization.CultureInfo.InvariantCulture) + "|" +
+        backingMargin.ToString("R", System.Globalization.CultureInfo.InvariantCulture);
+
+    // 貼圖用 MaterialPropertyBlock（不會被存檔），每次啟用都要重新套用；子物件的 Transform 不動
+    private void OnEnable() => ApplyTexture();
+
+    private void OnValidate()
+    {
+        ApplyTexture();
+        string sig = Signature();
+        if (string.IsNullOrEmpty(appliedSignature)) { appliedSignature = sig; return; } // 舊版建立的：沿用現有子物件
+        if (sig != appliedSignature) Apply();                                          // 只有 qrSize / backingMargin 改了才重設
+    }
+
+    private void ApplyTexture()
+    {
+        if (qrRenderer == null) return;
+        if (block == null) block = new MaterialPropertyBlock();
+        qrRenderer.GetPropertyBlock(block);
+        if (qrTexture != null) block.SetTexture(MainTexId, qrTexture);
+        qrRenderer.SetPropertyBlock(block);
+    }
 
     public void Apply()
     {
@@ -47,6 +71,7 @@ public class QRTarget : MonoBehaviour
             backing.localRotation = Quaternion.identity;
             backing.localScale = new Vector3(s, s, 0.006f);
         }
+        appliedSignature = Signature();
     }
 
     /// <summary>無人機球形碰撞體（中心、半徑）是否碰到偵測球。</summary>

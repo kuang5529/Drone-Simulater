@@ -6,7 +6,9 @@ using UnityEditor.SceneManagement;
 
 /// <summary>
 /// 參數化貨架。原點 = 貨架「背面」底部中心；本地 +X 朝走道（深度方向），+Y 往上，Z 為長度方向。
-/// 在 Inspector 改任何數值，_Generated 底下的零件會自動重建（請不要手動改 _Generated 內的物件）。
+/// 只有在 Inspector 改了「本元件的參數」時，_Generated 底下的零件才會自動重建；
+/// 進出 Play mode、重新載入場景、重新編譯都不會重建，手動修改 _Generated 內的零件會被保留
+///（但之後若再改本元件的參數，零件會依參數重建，手動修改會被覆蓋）。
 /// 所有零件都會套用 partTag（預設 obstacle），因此 15/30cm 警告、圓環提示與 logger 都會生效。
 /// </summary>
 [ExecuteAlways]
@@ -27,6 +29,17 @@ public class ShelfBuilder : MonoBehaviour
     public bool backPanel = true;
     [Min(0.005f)] public float backPanelThickness = 0.02f;
 
+    [Header("層板外露 (公尺)")]
+    [Tooltip("層板比貨架深度多出的量（前後各一半）")]
+    [Min(0f)] public float boardExtraDepth = 0f;
+    [Tooltip("層板比貨架長度多出的量（兩端各一半）")]
+    [Min(0f)] public float boardExtraLength = 0f;
+
+    [Header("自動重建")]
+    [Tooltip("開啟：改本元件參數時自動重建零件。關閉：永不自動重建，只能用右上角選單 Rebuild Shelf 手動重建。")]
+    public bool autoRebuild = true;
+    [SerializeField, HideInInspector] private string builtSignature = "";
+
     [Header("外觀與標記")]
     public Material frameMaterial;
     public Material boardMaterial;
@@ -35,17 +48,44 @@ public class ShelfBuilder : MonoBehaviour
 
     private const string GeneratedName = "_Generated";
 
+    // 參數指紋：只有指紋改變（= 參數真的被改）才重建
+    private string Signature() => string.Join("|",
+        length.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        depth.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        height.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        levels.ToString(System.Globalization.CultureInfo.InvariantCulture),
+        boardThickness.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        bottomClearance.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        postSize.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        maxPostSpacing.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        backPanel ? "1" : "0",
+        backPanelThickness.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        boardExtraDepth.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        boardExtraLength.ToString("R", System.Globalization.CultureInfo.InvariantCulture),
+        frameMaterial ? frameMaterial.name : "", boardMaterial ? boardMaterial.name : "", backMaterial ? backMaterial.name : "",
+        partTag ?? "");
+
 #if UNITY_EDITOR
     private void OnValidate()
     {
-        if (Application.isPlaying) return;
+        if (Application.isPlaying || !autoRebuild) return;
         EditorApplication.delayCall -= DelayedRebuild;
         EditorApplication.delayCall += DelayedRebuild;
     }
 
     private void DelayedRebuild()
     {
-        if (this == null || Application.isPlaying) return;
+        if (this == null || Application.isPlaying || !autoRebuild) return;
+        bool hasParts = transform.Find(GeneratedName) != null;
+        string sig = Signature();
+        if (hasParts && string.IsNullOrEmpty(builtSignature))
+        {
+            // 舊版建立的貨架：沿用現有零件，不重建
+            builtSignature = sig;
+            EditorUtility.SetDirty(this);
+            return;
+        }
+        if (hasParts && sig == builtSignature) return;   // 參數沒變（進出 Play、重新載入等）→ 不動零件
         Rebuild();
     }
 #endif
@@ -74,14 +114,14 @@ public class ShelfBuilder : MonoBehaviour
                 new Vector3(postSize, h, postSize), frameMaterial);
         }
 
-        // 層板：levels+1 片（最下層到頂板）
+        // 層板：levels+1 片（最下層到頂板）；可設定外露量
         float bottomY = bottomClearance + boardThickness / 2f;
         float topY = h - boardThickness / 2f;
         for (int i = 0; i <= levels; i++)
         {
             float y = Mathf.Lerp(bottomY, topY, (float)i / levels);
             MakePart(gen, "Board_" + i, new Vector3(depth / 2f, y, 0f),
-                new Vector3(depth, boardThickness, length), boardMaterial);
+                new Vector3(depth + boardExtraDepth, boardThickness, length + boardExtraLength), boardMaterial);
         }
 
         if (backPanel)
@@ -90,9 +130,13 @@ public class ShelfBuilder : MonoBehaviour
                 new Vector3(backPanelThickness, h, length), backMaterial);
         }
 
+        builtSignature = Signature();
 #if UNITY_EDITOR
         if (!Application.isPlaying && gameObject.scene.IsValid())
+        {
+            EditorUtility.SetDirty(this);
             EditorSceneManager.MarkSceneDirty(gameObject.scene);
+        }
 #endif
     }
 

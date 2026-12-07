@@ -1,0 +1,248 @@
+963194228	Main Camera	966,707,-733.3	1,1,1	0.7671194,0,0,0.641504347	1
+705507995	Directional Light	-15,3,-2	1,1,1	0.5,0,0,0.8660254	1
+2125158135	Indoor Light	0,2,1	1,1,1	0.408217877,-0.234569684,0.109381631,0.8754261	1
+208532734	EventSystem	0,0,0	1,1,1	0,0,0,1	1
+841613891	SoundManager	0,0,0	1,1,1	0,0,0,1	1
+439131316	OutofRangeLogger	4.077677,-3.26644,6.76644135	1,1,1	0,0,0,1	1
+1461580519	Obstacles Manager	2.81127071,-0.828656435,2.45743346	1,1,1	0,0,0,1	0
+9766822690554734571	930FlyArea	0,1.33009243,-1.7053	1.175,0.115398191,1.345	-0.7071068,0,0,0.7071068	1
+290981877	930FlyArea/Task_Warehouse	0,-14.77753,-0.988916636	0.851063848,0.7434943,8.665645	0.7071068,0,0,0.7071068	1
+74141817	930FlyArea/Task_Warehouse/Shelves	0,0,0	1,1,1	0,0,0,1	1
+65816052	930FlyArea/Task_Warehouse/Shelves/Shelf_Left	-1.175,0,2.4	1,1,1	0,0,0,1	1
+302555481	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated	0,0,0	1,1,1	0,0,0,1	1
+1366042640	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Front_0	0.325,1,-2.07499981	0.05,2,0.05	0,0,0,1	1
+800337561	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Back_0	0.025,1,-2.07499981	0.05,2,0.05	0,0,0,1	1
+776595174	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Front_1	0.325,1,-1.05	0.05,2,0.05	0,0,0,1	1
+1829098591	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Back_1	0.025,1,-1.05	0.05,2,0.05	0,0,0,1	1
+445420885	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Front_2	0.325,1,0	0.05,2,0.05	0,0,0,1	1
+632592646	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Back_2	0.025,1,0	0.05,2,0.05	0,0,0,1	1
+273316028	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Front_3	0.325,1,1.05	0.05,2,0.05	0,0,0,1	1
+1062802680	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Back_3	0.025,1,1.05	0.05,2,0.05	0,0,0,1	1
+1509740393	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Front_4	0.325,1,2.07499981	0.05,2,0.05	0,0,0,1	1
+1800126480	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Post_Back_4	0.025,1,2.07499981	0.05,2,0.05	0,0,0,1	1
+889407457	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Board_0	0.175,0.095,0	0.35,0.03,4.2	0,0,0,1	1
+907676468	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Board_1	0.175,0.5675,0	0.35,0.03,4.2	0,0,0,1	1
+1560141594	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Board_2	0.175,1.04,0	0.35,0.03,4.2	0,0,0,1	1
+942462809	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Board_3	0.175,1.5125,0	0.35,0.03,4.2	0,0,0,1	1
+1100501057	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/Board_4	0.175,1.985,0	0.35,0.03,4.2	0,0,0,1	1
+970615528	930FlyArea/Task_Warehouse/Shelves/Shelf_Left/_Generated/BackPanel	0.01,1,0	0.02,2,4.2	0,0,0,1	1
+1290311415	930FlyArea/Task_Warehouse/Shelves/Shelf_Right	1.175,0,2.4	1,1,1	0,1,0,-4.371139E-08	1
+1457937007	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated	0,0,0	1,1,1	0,0,0,1	1
+220109434	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Front_0	0.325,1,-2.07499981	0.05,2,0.05	0,0,0,1	1
+1246121868	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Back_0	0.025,1,-2.07499981	0.05,2,0.05	0,0,0,1	1
+1067063597	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Front_1	0.325,1,-1.05	0.05,2,0.05	0,0,0,1	1
+1907704519	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Back_1	0.025,1,-1.05	0.05,2,0.05	0,0,0,1	1
+1136692218	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Front_2	0.325,1,0	0.05,2,0.05	0,0,0,1	1
+828934205	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Back_2	0.025,1,0	0.05,2,0.05	0,0,0,1	1
+2034689273	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Front_3	0.325,1,1.05	0.05,2,0.05	0,0,0,1	1
+984686290	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Back_3	0.025,1,1.05	0.05,2,0.05	0,0,0,1	1
+1835267880	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Front_4	0.325,1,2.07499981	0.05,2,0.05	0,0,0,1	1
+646827370	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Post_Back_4	0.025,1,2.07499981	0.05,2,0.05	0,0,0,1	1
+209316263	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Board_0	0.175,0.095,0	0.35,0.03,4.2	0,0,0,1	1
+382220732	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Board_1	0.175,0.5675,0	0.35,0.03,4.2	0,0,0,1	1
+108637077	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Board_2	0.175,1.04,0	0.35,0.03,4.2	0,0,0,1	1
+390570812	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Board_3	0.175,1.5125,0	0.35,0.03,4.2	0,0,0,1	1
+237142318	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/Board_4	0.175,1.985,0	0.35,0.03,4.2	0,0,0,1	1
+1232808788	930FlyArea/Task_Warehouse/Shelves/Shelf_Right/_Generated/BackPanel	0.01,1,0	0.02,2,4.2	0,0,0,1	1
+253187391	930FlyArea/Task_Warehouse/Pillar	0,1.375,2.4	0.3,2.75,0.3	0,0,0,1	1
+1397077947	930FlyArea/Task_Warehouse/QR_Layouts	0,0,0	1,1,1	0,0,0,1	1
+704753095	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1	0,0,0	1,1,1	0,0,0,1	1
+1131051439	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_1	-0.8129999,1,1.4	1,1,1	0,0.7071068,0,0.7071068	1
+429362850	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_1/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+2092800406	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_1/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+267647361	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_2	0.8129999,1.3,1.9	1,1,1	0,-0.7071068,0,0.7071068	1
+1002185583	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_2/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1123346277	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_2/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+815297704	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_3	-0.8129999,0.7,2.6	1,1,1	0,0.7071068,0,0.7071068	1
+1644875312	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_3/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+941110570	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_3/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1887454156	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_4	0.8129999,1,3.1	1,1,1	0,-0.7071068,0,0.7071068	1
+1513164352	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_4/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+866991282	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_4/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+2065066187	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_5	-0.8129999,1.3,3.7	1,1,1	0,0.7071068,0,0.7071068	1
+187966960	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_5/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+159125819	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_5/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+2046173362	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_6	0.8129999,0.7,4.2	1,1,1	0,-0.7071068,0,0.7071068	1
+2011231838	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_6/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+284313366	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_1/QR_6/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1655531185	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2	0,0,0	1,1,1	0,0,0,1	0
+1041882210	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_1	-0.8129999,0.6,1.3	1,1,1	0,0.7071068,0,0.7071068	1
+1486536785	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_1/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1832994449	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_1/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1603156351	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_2	-0.8129999,1.3,2.3	1,1,1	0,0.7071068,0,0.7071068	1
+1509421649	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_2/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+92671246	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_2/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+456468743	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_3	-0.8129999,0.8,3.5	1,1,1	0,0.7071068,0,0.7071068	1
+885409584	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_3/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1031547456	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_3/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1262138088	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_4	0.8129999,1.2,1.8	1,1,1	0,-0.7071068,0,0.7071068	1
+1798868118	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_4/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1249409399	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_4/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+809025807	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_5	0.8129999,0.6,3	1,1,1	0,-0.7071068,0,0.7071068	1
+1429123461	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_5/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1103889826	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_5/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+341691628	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_6	0.8129999,1.4,4.1	1,1,1	0,-0.7071068,0,0.7071068	1
+809150775	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_6/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+933521991	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_2/QR_6/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+120945993	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3	0,0,0	1,1,1	0,0,0,1	0
+45805535	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_1	-0.8129999,0.8,1.5	1,1,1	0,0.7071068,0,0.7071068	1
+121921771	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_1/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1610292313	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_1/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1344059122	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_2	0.8129999,1.2,1.5	1,1,1	0,-0.7071068,0,0.7071068	1
+1356510249	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_2/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1394702558	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_2/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1966037219	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_3	-0.8129999,1.4,2.8	1,1,1	0,0.7071068,0,0.7071068	1
+901164557	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_3/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1775060656	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_3/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1092413085	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_4	0.8129999,0.6,2.8	1,1,1	0,-0.7071068,0,0.7071068	1
+1977004514	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_4/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1353810649	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_4/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+305613266	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_5	-0.8129999,1,4	1,1,1	0,0.7071068,0,0.7071068	1
+1027680225	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_5/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1670962005	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_5/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+841882947	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_6	0.8129999,1,4	1,1,1	0,-0.7071068,0,0.7071068	1
+1821927482	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_6/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+230320033	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_3/QR_6/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+488782476	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4	0,0,0	1,1,1	0,0,0,1	0
+2126293451	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_1	-0.8129999,1.35,2	1,1,1	0,0.7071068,0,0.7071068	1
+704389889	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_1/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+349058665	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_1/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+598428527	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_2	0.8129999,1.45,2.4	1,1,1	0,-0.7071068,0,0.7071068	1
+1947492478	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_2/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+2064171258	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_2/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1418488793	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_3	-0.8129999,0.5,3	1,1,1	0,0.7071068,0,0.7071068	1
+1720073677	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_3/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+540407002	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_3/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+2038090283	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_4	0.8129999,1.4,3.4	1,1,1	0,-0.7071068,0,0.7071068	1
+1546502839	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_4/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1097916588	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_4/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+384434172	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_5	-0.8129999,0.9,4	1,1,1	0,0.7071068,0,0.7071068	1
+1828270441	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_5/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+139633242	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_5/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1993614175	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_6	0.8129999,0.5,4.3	1,1,1	0,-0.7071068,0,0.7071068	1
+1717801270	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_6/QR	0,0,0	0.1,0.1,1	0,1,0,-4.371139E-08	1
+1126497655	930FlyArea/Task_Warehouse/QR_Layouts/QRLayout_4/QR_6/Backing	0,0,-0.004	0.120000005,0.120000005,0.006	0,0,0,1	1
+1688502359	Left Wall	-1.2,1.375,1.65	0.05,2.75,6.3	0,0,0,1	1
+716405797	Right Wall	1.2,1.375,1.65	0.05,2.75,6.3	0,0,0,1	1
+1571614365	Grid Plane	0,0.001,1.95	0.24,1,0.63	0,0,0,1	0
+9766822690554734571	drone	0,0,0	0.04,0.05,0.05	2.18556941E-08,0,0,1	1
+11557794424872482903	drone/Fans	-2.09547579E-09,-0.0148970289,-2.377674E-07	1,1,1	-0.7071068,0,0,0.7071067	1
+16209763278415103726	drone/Fans/fan.004	1.540957,1.31449914,0.168201864	1,1,1	0.9988311,-0.0483371951,2.093609E-08,-4.326195E-07	1
+406389103143455164	drone/Fans/fan.002	-1.54095709,1.31449914,0.168201864	0.99999994,0.99999994,1	0,0,0.575644255,0.817700267	1
+2165469100265650069	drone/Fans/fan.003	1.540957,-1.31449962,0.168201864	1,1,1	0,0,0.990224063,-0.139485925	1
+8463267938814179058	drone/Fans/fan.001	-1.54095709,-1.31449962,0.168201864	1.00000012,1.00000012,1	0.162768334,0.9866643,7.049915E-08,-4.27349732E-07	1
+11839694922820538985	drone/Eye	0.00569641637,-0.1422381,0.9997559	1,1,1	-0.7071068,0,0,0.7071067	1
+9119453067657350174	drone/stand	-2.09547579E-09,5.990267E-08,-2.38418551E-07	1,1,1	-0.7071068,0,0,0.7071067	1
+14830248204227798135	drone/Logo	0.332842529,0.274574429,0.127534151	1,1,1	-0.7071068,0,0,0.7071067	1
+599127536	FPV Camera	0,0,0.0519	1,1,1	0.104528457,0,0,0.9945219	1
+1558524014	TPV Camera	0,2.46,-1.2	0.1,0.1,0.1	0.419451982,0,0,0.907777548	1
+1631651636	UI Camera	-15.14,3.5,-4.32	1,1,1	0.423019618,-0.013731244,0.00272250874,0.9060124	1
+210690396	UI	960,540,0	1,1,1	0,0,0,1	1
+1262220268	UI/Panel	0,0,0	1,1,1	0,0,0,1	1
+1144187634	UI/Panel/FPV Screen	-480,0,0	1,1,1	0,0,0,1	1
+2097510483	UI/Panel/FPV Screen/leftFPVARUI	-430,0,0	5.5,1,1	0,0,0.7071068,0.7071068	0
+266809009	UI/Panel/FPV Screen/rightFPVARUI	430,0,0	5.5,1,1	0,0,-0.7071068,0.7071068	0
+979442098	UI/Panel/FPV Screen/QR Scan Square	0,0,0	1,1,1	0,0,0,1	0
+1593412555	UI/Panel/FPV Screen/QR Success Text	0,-175,0	1,1,1	0,0,0,1	1
+1059627703	UI/Panel/FPV Screen/QR Targets Left Text	-464,258,0	1,1,1	0,0,0,1	0
+584958176	UI/Panel/TPV Screen	480,0,0	1,1,1	0,0,0,1	1
+1601445968	UI/Panel/UI Screen	464,77,0	1,1,0	0,0,0,1	1
+552340044	UI/Dropdown	-90,329.7,0	2,2,1	0,0,0,1	0
+1640696549	UI/Dropdown/Label	-7.5,-0.5,0	1,1,1	0,0,0,1	1
+1807495844	UI/Dropdown/Arrow	65,0,0	1,1,1	0,0,0,1	1
+1567845947	UI/Dropdown/Template	0,-13,0	1,1,1	0,0,0,1	0
+1295092477	UI/Dropdown/Template/Viewport	-80,0,0	1,1,1	0,0,0,1	1
+1580898537	UI/Dropdown/Template/Viewport/Content	71,0,0	1,1,1	0,0,0,1	1
+2034886170	UI/Dropdown/Template/Viewport/Content/Item	0,-14,0	1,1,1	0,0,0,1	1
+1382569808	UI/Dropdown/Template/Viewport/Content/Item/Item Background	0,0,0	1,1,1	0,0,0,1	1
+51515731	UI/Dropdown/Template/Viewport/Content/Item/Item Checkmark	-61,0,0	1,1,1	0,0,0,1	1
+1497357678	UI/Dropdown/Template/Viewport/Content/Item/Item Label	5,-0.5,0	1,1,1	0,0,0,1	1
+277311931	UI/Dropdown/Template/Scrollbar	80,0,0	1,1,1	0,0,0,1	1
+1783070099	UI/Dropdown/Template/Scrollbar/Sliding Area	-10,-75,0	1,1,1	0,0,0,1	1
+1307766953	UI/Dropdown/Template/Scrollbar/Sliding Area/Handle	0,-52,0	1,1,1	0,0,0,1	1
+207970343	UI/QR Layout Dropdown	165,485,0	1.5,1.5,1	0,0,0,1	1
+963508840	UI/QR Layout Dropdown/Label	-7.5,-0.5,0	1,1,1	0,0,0,1	1
+152533675	UI/QR Layout Dropdown/Arrow	85,0,0	1,1,1	0,0,0,1	1
+854328389	UI/QR Layout Dropdown/Template	0,-13,0	1,1,1	0,0,0,1	0
+1262473309	UI/QR Layout Dropdown/Template/Viewport	-100,0,0	1,1,1	0,0,0,1	1
+731085621	UI/QR Layout Dropdown/Template/Viewport/Content	91,0,0	1,1,1	0,0,0,1	1
+407134348	UI/QR Layout Dropdown/Template/Viewport/Content/Item	0,-14,0	1,1,1	0,0,0,1	1
+1746024201	UI/QR Layout Dropdown/Template/Viewport/Content/Item/Item Background	0,0,0	1,1,1	0,0,0,1	1
+1037808361	UI/QR Layout Dropdown/Template/Viewport/Content/Item/Item Checkmark	-81,0,0	1,1,1	0,0,0,1	1
+38155356	UI/QR Layout Dropdown/Template/Viewport/Content/Item/Item Label	5,-0.5,0	1,1,1	0,0,0,1	1
+2013332718	UI/QR Layout Dropdown/Template/Scrollbar	100,0,0	1,1,1	0,0,0,1	1
+11187910	UI/QR Layout Dropdown/Template/Scrollbar/Sliding Area	-10,-75,0	1,1,1	0,0,0,1	1
+423943392	UI/QR Layout Dropdown/Template/Scrollbar/Sliding Area/Handle	0,-52,0	1,1,1	0,0,0,1	1
+1563910590	UI/TakeOffPanel	0,0,0	0.2,0.1,1	0,0,0,1	0
+297702474	UI/TakeOffPanel/Take Off	0,0,0	5,10,1	0,0,0,1	1
+1915124635	UI/StartPanel	0,0,0	0.2,0.1,1	0,0,0,1	0
+2024781745	UI/StartPanel/Start	0,0,0	5,10,1	0,0,0,1	1
+746065967	UI/InputHeldTooLongUI	0,0,0	0.5,0.2,1	0,0,0,1	0
+885542827	UI/InputHeldTooLongUI/Warning	0,0,0	2,5,1	0,0,0,1	1
+1944782306	UI/OutofLeft	0,0,0	0.5,0.2,1	0,0,0,1	0
+1380447440	UI/OutofLeft/Warning	0,0,0	2,5,1	0,0,0,1	1
+1380491887	UI/OutofRight	0,0,0	0.5,0.2,1	0,0,0,1	0
+375654892	UI/OutofRight/Warning	0,0,0	2,5,1	0,0,0,1	1
+2096478184	UI/OutofUp	0,0,0	0.5,0.2,1	0,0,0,1	0
+1129303534	UI/OutofUp/Warning	0,0,0	2,5,1	0,0,0,1	1
+1414004817	UI/OutofForward	0,0,0	0.5,0.2,1	0,0,0,1	0
+623320447	UI/OutofForward/Warning	0,0,0	2,5,1	0,0,0,1	1
+1416438514	UI/OutofBackward	0,0,0	0.5,0.2,1	0,0,0,1	0
+564369	UI/OutofBackward/Warning	0,0,0	2,5,1	0,0,0,1	1
+1486984437	UI/LandPanel	0,0,0	0.2,0.1,1	0,0,0,1	0
+1770278182	UI/LandPanel/Land	0,0,0	5,10,1	0,0,0,1	1
+98991672	UI/Task1FinishedUI	0,0,0	0.2,0.1,1	0,0,0,1	0
+654331078	UI/Task1FinishedUI/End	0,0,0	5,10,1	0,0,0,1	1
+9000000010	UI/AR Condition Dropdown	-165,485,0	1.5,1.5,1	0,0,0,1	1
+9000000039	UI/AR Condition Dropdown/Label	-7.5,-0.5,0	1,1,1	0,0,0,1	1
+9000000045	UI/AR Condition Dropdown/Arrow	85,0,0	1,1,1	0,0,0,1	1
+9000000032	UI/AR Condition Dropdown/Template	0,-13,0	1,1,1	0,0,0,1	0
+9000000015	UI/AR Condition Dropdown/Template/Viewport	-100,0,0	1,1,1	0,0,0,1	1
+9000000037	UI/AR Condition Dropdown/Template/Viewport/Content	91,0,0	1,1,1	0,0,0,1	1
+9000000049	UI/AR Condition Dropdown/Template/Viewport/Content/Item	0,-14,0	1,1,1	0,0,0,1	1
+9000000024	UI/AR Condition Dropdown/Template/Viewport/Content/Item/Item Background	0,0,0	1,1,1	0,0,0,1	1
+9000000001	UI/AR Condition Dropdown/Template/Viewport/Content/Item/Item Checkmark	-81,0,0	1,1,1	0,0,0,1	1
+9000000028	UI/AR Condition Dropdown/Template/Viewport/Content/Item/Item Label	5,-0.5,0	1,1,1	0,0,0,1	1
+9000000005	UI/AR Condition Dropdown/Template/Scrollbar	100,0,0	1,1,1	0,0,0,1	1
+9000000043	UI/AR Condition Dropdown/Template/Scrollbar/Sliding Area	-10,-75,0	1,1,1	0,0,0,1	1
+9000000020	UI/AR Condition Dropdown/Template/Scrollbar/Sliding Area/Handle	0,-52,0	1,1,1	0,0,0,1	1
+1664027993	ObstacleLineManager	-15.0778723,-0.008122593,0.58010155	1,1,1	0,0,0,1	0
+1636246029	UI Cube	-15,0,0	1.5,1.5,1.5	0,0,0,1	0
+2039675166	UI Cube/UpAxis	0,0.2,0	0.1,0.3,0.1	0,0,0,1	1
+2033875171	UI Cube/DownAxis	0,-0.3,0	0.1,0.3,0.1	0,0,0,1	1
+920039258	UI Cube/FrontAxis	0,0,0.3	0.1,0.3,0.1	0.7071068,0,0,0.7071068	1
+402650561	UI Cube/FrontAxis/FrontEnd	0,1,0	3,3,1	-0.7071068,0,0,0.7071068	0
+169155367	UI Cube/BackAxis	0,0,-0.3	0.1,0.3,0.1	0.7071068,0,0,0.7071068	1
+1870611772	UI Cube/LeftAxis	-0.3,0,0	0.1,0.3,0.1	0,0,0.7071068,0.7071068	1
+1648098665	UI Cube/RightAxis	0.3,0,0	0.1,0.3,0.1	0,0,0.7071068,0.7071068	1
+114268897	FPVARManager	960,540,0	1,1,1	0,0,0,1	0
+941817955	ShadowManager	960,540,0	1,1,1	0,0,0,1	0
+130452525	ConcentricCircleManager	960,540,0	1,1,1	0,0,0,1	1
+723799130	ZoneBuilder	-0.3863994,2.30139279,2.02508354	1,1,1	0,0,0,1	1
+713457198	QRScanMissionManager	0,0,0	1,1,1	0,0,0,1	1
+QRT	45805536	QRLayout_3/QR_1	0.1,0.3,0.01
+QRT	267647362	QRLayout_1/QR_2	0.1,0.3,0.01
+QRT	305613267	QRLayout_3/QR_5	0.1,0.3,0.01
+QRT	341691629	QRLayout_2/QR_6	0.1,0.3,0.01
+QRT	384434173	QRLayout_4/QR_5	0.1,0.3,0.01
+QRT	456468744	QRLayout_2/QR_3	0.1,0.3,0.01
+QRT	598428528	QRLayout_4/QR_2	0.1,0.3,0.01
+QRT	809025808	QRLayout_2/QR_5	0.1,0.3,0.01
+QRT	815297705	QRLayout_1/QR_3	0.1,0.3,0.01
+QRT	841882948	QRLayout_3/QR_6	0.1,0.3,0.01
+QRT	1041882211	QRLayout_2/QR_1	0.1,0.3,0.01
+QRT	1092413086	QRLayout_3/QR_4	0.1,0.3,0.01
+QRT	1131051440	QRLayout_1/QR_1	0.1,0.3,0.01
+QRT	1262138089	QRLayout_2/QR_4	0.1,0.3,0.01
+QRT	1344059123	QRLayout_3/QR_2	0.1,0.3,0.01
+QRT	1418488794	QRLayout_4/QR_3	0.1,0.3,0.01
+QRT	1603156352	QRLayout_2/QR_2	0.1,0.3,0.01
+QRT	1887454157	QRLayout_1/QR_4	0.1,0.3,0.01
+QRT	1966037220	QRLayout_3/QR_3	0.1,0.3,0.01
+QRT	1993614176	QRLayout_4/QR_6	0.1,0.3,0.01
+QRT	2038090284	QRLayout_4/QR_4	0.1,0.3,0.01
+QRT	2046173363	QRLayout_1/QR_6	0.1,0.3,0.01
+QRT	2065066188	QRLayout_1/QR_5	0.1,0.3,0.01
+QRT	2126293452	QRLayout_4/QR_1	0.1,0.3,0.01
+SHB	65816053	Shelf_Left	4.2,0.35,2,4
+SHB	1290311416	Shelf_Right	4.2,0.35,2,4

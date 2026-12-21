@@ -6046,7 +6046,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11a82f6464874d84d8d64db193d5d407, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  participantName: test
+  participantName: 6
   logsRootFolder: Logs
   arConditionDropdown: {fileID: 9000000011}
   missingNameMessage: Participant name is not set

@@ -1,0 +1,7 @@
+episode_id,level,enter_t_ms,exit_t_ms,duration_ms,enter_time,mission_phase,vc_condition,qr_search_segment,enter_x,enter_y,enter_z,nearest_obstacle
+1,30cm,82554.2,88595.6,6041.4,2026-12-11T16:09:10.446+08:00,Running,BothVC,3,0.3886,1.2324,2.0682,Pillar
+2,30cm,99414.6,105631.5,6216.9,2026-12-11T16:09:27.307+08:00,Running,BothVC,3,0.5084,0.5872,2.9985,Shelf_Right
+3,30cm,117412.8,135317.8,17905.0,2026-12-11T16:09:45.305+08:00,Running,BothVC,4,0.5087,1.1644,3.7379,Shelf_Right
+4,30cm,221192.2,234641.2,13449.0,2026-12-11T16:11:29.084+08:00,Running,BothVC,6,-0.5085,0.7510,2.8834,Shelf_Left
+5,30cm,235833.5,239734.8,3901.3,2026-12-11T16:11:43.726+08:00,Running,BothVC,6,-0.5085,1.3252,2.2218,Shelf_Left
+6,30cm,241017.7,242692.1,1674.4,2026-12-11T16:11:48.910+08:00,Running,BothVC,6,-0.4497,1.2605,2.2715,Pillar

@@ -1,0 +1,16 @@
+{
+  "session_id": "20261211_160747_892_87da48a1",
+  "participant": "P03",
+  "session_folder": "P03/BothVC_QRLayout_2/Trial_01",
+  "start_time": "2026-12-11T16:07:47.892+08:00",
+  "scene": "AR_Final",
+  "unity_version": "2023.2.22f1",
+  "session_duration_ms": 246010.977,
+  "qr_layout_index": 2,
+  "qr_layout_name": "QRLayout_2",
+  "vc_condition_at_mission_start": "BothVC",
+  "vc_condition_now": "BothVC",
+  "settings": {"warning_outer_radius_m": 0.3, "warning_inner_radius_m": 0.15, "warning_definition": "same as ring cue: drone position projected to y=0.01, any collider tagged 'obstacle'", "qr_detect_radius_m": 0.3, "qr_size_m": 0.1, "scan_required_hold_s": 1.5, "collision_definition": "drone body physically contacts a collider tagged 'obstacle' (shelves, pillar, walls); boundary violations counted separately", "collision_merge_ms": 100},
+  "qr_targets": [{"qr_id": 1, "x": -0.788, "y": 0.808, "z": 1.3, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 2, "x": -0.788, "y": 1.3, "z": 2.3, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 3, "x": -0.788, "y": 0.8, "z": 3.5, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 4, "x": 0.788, "y": 1.2, "z": 1.8, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 5, "x": 0.788, "y": 0.6, "z": 3, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 6, "x": 0.788, "y": 1.4, "z": 4.1, "detect_radius_m": 0.3, "qr_size_m": 0.1}],
+  "time_base": "*_t_ms = milliseconds since session start (same base as trajectory.csv ElapsedSeconds)"
+}

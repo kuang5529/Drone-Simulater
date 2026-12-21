@@ -1,0 +1,16 @@
+{
+  "session_id": "20261210_132214_148_bffb53d5",
+  "participant": "P08",
+  "session_folder": "P08/FPVVC_QRLayout_4/Trial_01",
+  "start_time": "2026-12-10T13:22:14.148+08:00",
+  "scene": "AR_Final",
+  "unity_version": "2023.2.22f1",
+  "session_duration_ms": 139085.854,
+  "qr_layout_index": 4,
+  "qr_layout_name": "QRLayout_4",
+  "vc_condition_at_mission_start": "FPVVC",
+  "vc_condition_now": "FPVVC",
+  "settings": {"warning_outer_radius_m": 0.3, "warning_inner_radius_m": 0.15, "warning_definition": "same as ring cue: drone position projected to y=0.01, any collider tagged 'obstacle'", "qr_detect_radius_m": 0.3, "qr_size_m": 0.1, "scan_required_hold_s": 1.5, "collision_definition": "drone body physically contacts a collider tagged 'obstacle' (shelves, pillar, walls); boundary violations counted separately", "collision_merge_ms": 100},
+  "qr_targets": [{"qr_id": 1, "x": -0.788, "y": 1.35, "z": 2, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 2, "x": 0.788, "y": 1.45, "z": 2.4, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 3, "x": -0.788, "y": 0.637, "z": 3, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 4, "x": 0.788, "y": 1.4, "z": 3.4, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 5, "x": -0.788, "y": 0.9, "z": 4, "detect_radius_m": 0.3, "qr_size_m": 0.1}, {"qr_id": 6, "x": 0.788, "y": 0.852, "z": 4.3, "detect_radius_m": 0.3, "qr_size_m": 0.1}],
+  "time_base": "*_t_ms = milliseconds since session start (same base as trajectory.csv ElapsedSeconds)"
+}
